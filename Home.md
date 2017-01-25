@@ -1,1 +1,3 @@
-Welcome to the rails-sports-app wiki!
+Welcome to our Sports networking application!
+
+
