@@ -10,4 +10,4 @@ The course runs until April 22nd so developing the entire application in three m
 
 **Technologies** 
 
-The web platform will be developed using the ruby on rails framework. The framework uses front end technologies HTML, CSS and JavaScipt,s and uses ruby for the backend. We will use Circle CI for continuous integration and Heroku for our server. The development will be done in the Cloud9 IDE and we will sync our project with this Github repository.
+The web platform will be developed using the ruby on rails framework. The framework uses front end technologies HTML, CSS and JavaScipt,s and uses ruby for the backend. We will use Circle CI for continuous integration and Heroku for our server. The development will be done in the Cloud9 IDE and we will sync our project with this Github repository. We will also be integrating Zenhub into our wiki for bug tracking.
