@@ -1,3 +1,35 @@
+## Meeting 3: February 3
+
+**What has been done over the last week?**
+* Environment Setup
+* Made the application "Production ready" using Heroku 
+* Created detailed UI designs of various pages on the website.
+
+**Looking Ahead**
+
+* Update Github Wiki
+  * Read-me file on github needs to be updated to reflect the configuration process for our application
+  * If a developer wanted to join our team, the read-me file should display exactly how to setup environment so he/she can    contribute right away
+  * Add design Pictures - Either scan drawings or use software (Balsamiq, Adobe Experience Design)
+  * Add project plan
+
+**Begin first iteration**
+* Look into dynamic attributes for statistics
+* Begin developing backend for User Registration
+* Begin developing backend for Events
+
+
+
+
+
+## Meeting 2: January 25
+
+**Informal Meeting**
+* Learn course requirements
+* Sign and submit necessary forms for registration
+* Discuss course requirements, deliverables, and processes 
+
+
 ## Meeting 1: January 18 
 
 **What is the project?**
