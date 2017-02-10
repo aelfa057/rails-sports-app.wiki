@@ -57,5 +57,20 @@ Our final software will contain a web platform and a mobile platform. Because al
 * Apr 5th - Complete software integration and testing - (10 hours)
 * Apr 12th - Begin mobile platform development - (5 hours)
 
+**Ramy’s Work Plan (135 hours + 10 extra hours)**
+
+* Jan 18th - Project expectations, technology and environment setup.	(10 hours)
+* Jan 25th - Application Definition and requirements	(15 hours)
+* Feb 1st - Login page and User model/controller + SessionsController: login/logout (10 hours)
+* Feb 8th - Well defined API for match component (15 hours)
+* Feb 15th - Team model/controller and tests	(10 hours)
+* Feb 22nd - Match model/controller (solo and team option) and tests	(10 hours)
+* Mar 1st  - Views based on UI designs (for match component)	(15 hours)
+* Mar 8th - Lobby view and model/controller + Tested Lobbies based on location (using Google Maps API)(15 hours)
+* Mar 15th - Match component fully tested/working (5 hours)
+* Mar 22nd - Well defined API for tournament component (5 hours)	
+* Mar 29th - Implement tournament model/controller (10 hours)
+* Apr 5th - Tested tournament (integration test)(15 hours)
+* Apr 12th - Consumed from mobile platform (5 hours)
 
 
