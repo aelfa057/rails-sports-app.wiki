@@ -72,5 +72,3 @@ Our final software will contain a web platform and a mobile platform. Because al
 * Mar 29th - Implement tournament model/controller (10 hours)
 * Apr 5th - Tested tournament (integration test)(15 hours)
 * Apr 12th - Consumed from mobile platform (5 hours)
-
-
