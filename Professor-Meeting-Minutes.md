@@ -1,3 +1,21 @@
+## Meeting 4: February 10
+
+**What has been done since last meeting?**
+* Implemented Continuous Integration using Circle CI software
+* Began implementing application theme (Toolbar, Login Page etc.)
+* Began implementing DB functionality (user models and validations)
+  * Look into using third party DB software such as Google Firebase (Could make DB maintenance easier)
+* Updated Wiki:
+  * Professor Meeting Minutes
+  * Configuration Setup (found in read-me)
+
+**Looking Forward**
+* Remember to make code commits weekly for review.
+  * Preferably when a feature is complete but there should be a commit atleast once/week for each collaborator
+* Complete Login functionality as well and start thinking about page routing
+  * Session control, Admin control, and what should the user see when they log in?
+* Ramy is working on back-end, Ali is working on front end; Begin linking these components to each other
+
 ## Meeting 3: February 3
 
 **What has been done over the last week?**
