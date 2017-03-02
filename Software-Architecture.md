@@ -1,5 +1,5 @@
 The web platform for our sporting application will be developed using the Ruby on Rails framework. This framework uses the Model-View-Controller (MVC) design pattern, where the controllers act as intermediaries between the views and the models. This design pattern will help development in areas such as: Separation of concerns, database communication (HTTP requests), easy JavaScript integration, etc. Our initial architectural diagram is as follows:
 
-INSERT IMAGE LINK HERE
+![alt text](https://s24.postimg.org/6xdkae5hh/Rails_Sports_Architecture.png "Logo Title Text 1")
 
 Typically, the user would perform an action through the web browser, the browser would then communicate with the controller which tells the model which data it requires from the database. Once the model passes this data to the controller, the controller displays the data in the desired view, where it can be seen by the user.
