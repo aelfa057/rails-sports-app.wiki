@@ -1,3 +1,29 @@
+## Meeting 6: March 3
+
+**What has been done since last meeting?**
+* Wiki Updates
+  * Software Architecture Page
+  * Meeting Minutes
+  * Design Pages
+* Code
+  * Sessions to handle Login/Logout feature
+  * Admin User functionality to simplify DB testing
+  * Page Routing
+  * Team/Event model implementation has begun (not completed)
+  * Circle CI functioning properly
+* **Meeting with customer**
+  * Would like us to hold off on UI design
+  * Will provide more detailed designs (with colour, pictures etc.) based off original designs
+
+**Looking Ahead**
+  * Independent feature testing
+  * Implement functionality for integrating separate features
+  * Integration testing
+
+## Meeting 5: February 24
+
+**NO MEETING READING WEEK**
+
 ## Meeting 4: February 10
 
 **What has been done since last meeting?**
