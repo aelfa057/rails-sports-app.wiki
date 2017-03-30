@@ -1,3 +1,21 @@
+## Meeting 7: March 10
+
+**What has been done since the last meeting?**
+* Mostly Backend functionality
+  * Created all models(validations dependencies associations)
+  * Created all tables and migrations for match, team, and team member tables
+  * Began creating views for the team features (team creation, deletion, indexing, and showing)
+  * Completed the routing functionality for page navigation
+
+**Looking Ahead**
+* Completing baseline features
+  * Users should be able to perform main use cases
+    * Login feature that leads to user dashboard.
+    * From the dashboard, the user should be able to create a team, create a match, join a team
+  * We want to add in a "team captain" feature that allows the captains of teams to perform certain actions (i.e. match reporting, initiate challenge, accept/decline challenge etc.)
+  * Unit testing will begin on the available models.
+  * Following the unit testing, we will begin integration testing of the main features/use cases 
+
 ## Meeting 6: March 3
 
 **What has been done since last meeting?**
