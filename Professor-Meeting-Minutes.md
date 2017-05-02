@@ -1,3 +1,18 @@
+## Meeting 9: Informal status update
+
+**What has been done since last meeting**
+* The functional components from phase 2 have been completed
+  * Testing is almost complete and will be done shortly
+* Phase 3 design/development has begun
+  * Ramy focusing on User Interface features
+  * Ali Focusing on functionality of the component
+
+**Looking Ahead**
+* Final week before submission of project is required
+* Heroku Link will be finalized and delivered on May 10
+* Phase 3 implementation/Testing needs to be completed by the end of the week
+* Phase 2 testing will be completed within the next 2 days 
+
 ## Meeting 8: April 17
 
 **Project Status**
