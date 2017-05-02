@@ -1,3 +1,21 @@
+## Meeting 8: April 17
+
+**Project Status**
+* Phase 1 is complete (all functionality and testing)
+* Phase 2 is currently in progress
+  * Team component is complete, match component is nearing completion
+    * Once these features are complete, we will begin unit and integration testing for these components.
+* Phase 3 discussions have begun to take place
+  * What validations the model will have
+  * Libraries we will use for easy styling
+
+**Looking Ahead**
+* Main goal right now is to complete the functionality for phase 2 so testing can begin
+* We must include some sort of UI testing (ex: selenium or built in rails UI tests)
+* Status updates will be given as the course nears the end (classes are over)
+* Final submission date is **May 10**
+
+
 ## Meeting 7: March 10
 
 **What has been done since the last meeting?**
